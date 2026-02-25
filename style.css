@@ -1,0 +1,46 @@
+body {
+  font-size: auto;
+}
+
+div {
+  display: grid;
+  border: 2px solid black;
+  
+}
+span{
+    text-align: right;
+    grid-row: 1;
+    grid-column: 3;
+
+}
+
+#id{
+    position:absolute;
+    padding-left: 90%;
+    
+}
+
+.id{
+  background-color: yellow;
+
+}
+.class > .id{
+    width: 70px;
+}
+#class{
+    border: 2px solid black;
+}
+
+.class {
+  font-style: italic;
+  grid-row: 3;
+ 
+}
+
+#H {
+  grid-column: 2;
+  width: 33.33%;
+  margin: 0 auto;
+  text-align: right;
+  border: 2px solid black;
+}
